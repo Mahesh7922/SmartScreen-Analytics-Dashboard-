@@ -341,20 +341,6 @@ KPI cards use `streamlit.components.v1.html()` to inject fully custom HTML/CSS i
 
 ---
 
-## 📄 Documentation
-
-A comprehensive **interview-ready Word document** is included:
-
-📂 `SmartScreen_Analytics_Interview_Documentation.docx`
-
-Covers:
-- ✅ 2-minute verbal pitch script
-- ✅ Full dataset column dictionary
-- ✅ Architecture decisions & library rationale
-- ✅ Every chart explained (type chosen + insight revealed)
-- ✅ 8 key findings in plain English
-- ✅ 20 interview Q&As with model answers (Technical, Analytical, Behavioral)
-- ✅ Quick-reference cheat sheet (20 key facts)
 
 To regenerate the document:
 ```bash
